@@ -178,7 +178,7 @@ fuel.on('connection', (isConnected) => {
 });
 ```
 
-## Fuer Wallet Connector
+## Fuel Wallet Connector
 
 The Connector implements an interface compatible with the `FuelConnector`. Once the connector is connected to the Fuel SDK instance, which is the main entry point for the application, the FuelConnect controller will target the instance of the Connector and call the methods directly.
 
