@@ -9,7 +9,7 @@ Combined with fuel predicates, this layer enables a lot of UX cases, like
 - connecting with eth-compatible wallets
 - connecting with sol-compatible wallets
 - connecting through mobile signature
-- _any other way of connection that an appplication can imagine_ 💡 
+- _any other way of connection that an application can imagine_ 💡 
 
 ## Background
 
