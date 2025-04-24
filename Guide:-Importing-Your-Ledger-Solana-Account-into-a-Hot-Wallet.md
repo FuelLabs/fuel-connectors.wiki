@@ -97,6 +97,5 @@ After signing:
 
 If you encounter issues:
 
-- Contact our support team at `[your-support-email]`
 - Visit Phantom’s [Help Center](https://help.phantom.app)
 - Or consult Solflare’s [Support Page](https://solflare.com/support)
